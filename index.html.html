@@ -1,0 +1,110 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Shashmitha Premananthan | Full Stack Developer & Data Analyst</title>
+<meta name="description" content="Portfolio of Shashmitha Premananthan, entry-level Full Stack Developer and Data Analyst.">
+<style>
+:root{--bg:#0b1220;--bg2:#111a2e;--card:#162036;--text:#e6ebf5;--muted:#9aa7c0;--accent:#4f8cff;--accent2:#22d3ee;--border:#243049}
+body.light{--bg:#f6f8fc;--bg2:#fff;--card:#fff;--text:#1b2438;--muted:#5b6780;--accent:#2457d6;--accent2:#0891b2;--border:#dfe5f0}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:'Segoe UI',system-ui,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.65;transition:.3s}
+nav{position:sticky;top:0;z-index:10;background:var(--bg2);border-bottom:1px solid var(--border);display:flex;justify-content:space-between;align-items:center;padding:12px 6%;flex-wrap:wrap}
+nav .logo{font-weight:700;font-size:18px;color:var(--accent)}nav ul{display:flex;gap:20px;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+nav a{color:var(--text);text-decoration:none;font-size:14px}nav a:hover{color:var(--accent)}
+#theme{background:none;border:1px solid var(--border);color:var(--text);border-radius:20px;padding:4px 12px;cursor:pointer}
+.hero{padding:90px 6% 70px;display:grid;grid-template-columns:1.4fr 1fr;gap:40px;align-items:center;max-width:1150px;margin:auto}
+.hero small{color:var(--accent2);letter-spacing:2px;text-transform:uppercase;font-weight:600}
+.hero h1{font-size:46px;margin:8px 0}.hero h1 span{background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;color:transparent}
+.role{font-size:20px;color:var(--muted);min-height:30px}.hero p{color:var(--muted);max-width:560px}
+.btn{display:inline-block;padding:11px 22px;border-radius:8px;text-decoration:none;font-weight:600;margin:8px 8px 0 0;font-size:14px}
+.primary{background:var(--accent);color:#fff}.ghost{border:1px solid var(--accent);color:var(--accent)}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:14px}.stat{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:20px;text-align:center}
+.stat b{font-size:30px;color:var(--accent);display:block}.stat span{color:var(--muted);font-size:13px}
+section{max-width:1150px;margin:auto;padding:60px 6%}
+h2{font-size:28px;margin:0 0 6px}h2:after{content:"";display:block;width:50px;height:3px;background:var(--accent);margin-top:8px;border-radius:2px}
+.sub{color:var(--muted);margin-bottom:28px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
+.card{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:22px;transition:.25s}
+.card:hover{transform:translateY(-4px);border-color:var(--accent)}
+.card h3{margin:0 0 4px}.meta{color:var(--accent2);font-size:13px;font-weight:600}
+.tag{display:inline-block;background:rgba(79,140,255,.15);color:var(--accent);border-radius:20px;padding:2px 11px;margin:8px 5px 0 0;font-size:12px}
+.skill{margin-bottom:14px}.skill div{display:flex;justify-content:space-between;font-size:14px}
+.bar{height:8px;background:var(--border);border-radius:6px;overflow:hidden;margin-top:4px}.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--accent),var(--accent2));border-radius:6px;transition:width 1.2s}
+.timeline{border-left:2px solid var(--border);padding-left:24px}.t-item{position:relative;margin-bottom:26px}
+.t-item:before{content:"";position:absolute;left:-32px;top:6px;width:14px;height:14px;border-radius:50%;background:var(--accent)}
+.t-item ul{margin:8px 0 0;padding-left:18px;color:var(--muted)}
+.reveal{opacity:0;transform:translateY(24px);transition:.7s}.reveal.show{opacity:1;transform:none}
+form{display:grid;gap:12px}input,textarea{background:var(--card);border:1px solid var(--border);color:var(--text);padding:12px;border-radius:8px;font:inherit}
+footer{text-align:center;padding:30px;color:var(--muted);border-top:1px solid var(--border);font-size:14px}
+@media(max-width:800px){.hero{grid-template-columns:1fr}.hero h1{font-size:34px}nav ul{display:none}}
+</style></head><body>
+<nav><div class="logo">SP.</div><ul><li><a href="#about">About</a></li><li><a href="#skills">Skills</a></li><li><a href="#experience">Experience</a></li><li><a href="#projects">Projects</a></li><li><a href="#education">Education</a></li><li><a href="#contact">Contact</a></li></ul><button id="theme">Light / Dark</button></nav>
+
+<div class="hero"><div><small>Welcome to my portfolio</small><h1>I am <span>Shashmitha Premananthan</span></h1>
+<div class="role" id="role"></div>
+<p>Final-year Information Technology student with hands-on internship experience in full stack development and data analytics. I build reliable web applications and turn raw data into clear, actionable insight.</p>
+<a class="btn primary" href="#contact">Contact Me</a><a class="btn ghost" href="Shashmitha_Premananthan_Resume.docx" download>Download Resume</a>
+<a class="btn ghost" href="https://github.com/shashmiprem35-dev" target="_blank" rel="noopener">GitHub</a><a class="btn ghost" href="https://www.linkedin.com/in/shashmi-prem-2594582a3" target="_blank" rel="noopener">LinkedIn</a></div>
+<div class="stats"><div class="stat"><b>3</b><span>Internships</span></div><div class="stat"><b>4</b><span>Projects</span></div><div class="stat"><b>8.0</b><span>CGPA</span></div><div class="stat"><b>5</b><span>Certifications &amp; Workshops</span></div></div></div>
+
+<section id="about" class="reveal"><h2>About Me</h2><p class="sub">Who I am and what I am looking for</p>
+<div class="card"><p>I am a final-year Bachelor of Information Technology student at RVS College of Engineering and Technology. I work with React JS, FastAPI and SQL to build full stack applications, and with Python, Pandas and Power BI to clean, analyse and visualise data.</p>
+<p>I am seeking an entry-level <b>Full Stack Developer</b> or <b>Data Analyst</b> role where I can apply my technical skills, deliver dependable solutions, and continue growing as a software professional.</p></div></section>
+
+<section id="skills" class="reveal"><h2>Technical Skills</h2><p class="sub">Tools and technologies I work with</p>
+<div class="grid"><div class="card"><h3>Proficiency</h3><br>
+<div class="skill"><div><span>Python</span><span>85%</span></div><div class="bar"><i data-w="85"></i></div></div>
+<div class="skill"><div><span>React JS</span><span>80%</span></div><div class="bar"><i data-w="80"></i></div></div>
+<div class="skill"><div><span>FastAPI &amp; REST APIs</span><span>78%</span></div><div class="bar"><i data-w="78"></i></div></div>
+<div class="skill"><div><span>SQL</span><span>80%</span></div><div class="bar"><i data-w="80"></i></div></div>
+<div class="skill"><div><span>Power BI</span><span>75%</span></div><div class="bar"><i data-w="75"></i></div></div>
+<div class="skill"><div><span>JavaScript, HTML &amp; CSS</span><span>78%</span></div><div class="bar"><i data-w="78"></i></div></div></div>
+<div class="card"><h3>Skill Areas</h3>
+<p class="meta">Programming</p><span class="tag">Python</span><span class="tag">JavaScript</span><span class="tag">SQL</span>
+<p class="meta" style="margin-top:16px">Full Stack Development</p><span class="tag">React JS</span><span class="tag">FastAPI</span><span class="tag">REST APIs</span><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">SQL Databases</span>
+<p class="meta" style="margin-top:16px">Data Analysis</p><span class="tag">Pandas</span><span class="tag">NumPy</span><span class="tag">Data Cleaning</span><span class="tag">EDA</span><span class="tag">Machine Learning</span><span class="tag">Data Visualization</span>
+<p class="meta" style="margin-top:16px">Tools &amp; Other</p><span class="tag">Power BI</span><span class="tag">MS Excel</span><span class="tag">Cloud Fundamentals</span><span class="tag">Computer Vision</span></div></div></section>
+
+<section id="experience" class="reveal"><h2>Internship Experience</h2><p class="sub">Professional exposure so far</p><div class="timeline">
+<div class="t-item"><h3>Full Stack Developer Intern</h3><div class="meta">Techspire Solutions, Coimbatore | Sep 2026 - Present</div><ul><li>Completed two company projects, Toolshopee and FleetMatrix, building frontend features with React JS and backend APIs with FastAPI.</li><li>Design and query SQL databases and use Python to support application and reporting needs.</li></ul></div>
+<div class="t-item"><h3>Data Analytics Intern</h3><div class="meta">App Innovation Technologies Pvt. Ltd., Coimbatore | Jan 2026</div><ul><li>Cleaned and analysed datasets using Python and Excel to identify trends and insights.</li><li>Built Power BI visualisations to present findings clearly to stakeholders.</li></ul></div>
+<div class="t-item"><h3>Frontend Web Development Intern</h3><div class="meta">Nextskill Technologies Pvt. Ltd., Coimbatore | Jan 2025</div><ul><li>Built responsive user interfaces using React JS, HTML and CSS.</li></ul></div></div></section>
+
+<section id="projects" class="reveal"><h2>Projects</h2><p class="sub">Selected work</p><div class="grid">
+<div class="card"><div class="meta">Sep 2026 - Oct 2026 | Techspire Solutions</div><h3>Toolshopee</h3><p>E-commerce web application for online tool shopping, with product browsing, cart and order features. A responsive React JS frontend connects to a FastAPI backend through REST APIs, with data stored in a SQL database.</p><span class="tag">React JS</span><span class="tag">FastAPI</span><span class="tag">SQL</span></div>
+<div class="card"><div class="meta">Nov 2026 - Dec 2026 | Techspire Solutions</div><h3>FleetMatrix</h3><p>Fleet management and analytics system to manage vehicles, drivers and trips, with an analytics dashboard that tracks fleet performance and supports data-driven decisions.</p><span class="tag">React JS</span><span class="tag">FastAPI</span><span class="tag">Python</span><span class="tag">SQL</span></div>
+<div class="card"><div class="meta">Jan 2025 - Jan 2026</div><h3>Disease Prediction Using Machine Learning</h3><p>Model that predicts diseases from patient symptoms. Healthcare data was collected, cleaned and analysed using Python and Excel.</p><span class="tag">Python</span><span class="tag">Pandas</span><span class="tag">NumPy</span><span class="tag">ML</span></div>
+<div class="card"><div class="meta">Mar 2026 - Jul 2026</div><h3>Sign Language Prediction</h3><p>Real-time hand-gesture recognition system using machine learning and computer vision. Image processing and a trained gesture classifier support people with hearing and speech impairments.</p><span class="tag">Machine Learning</span><span class="tag">Computer Vision</span></div></div>
+<p><a class="btn primary" href="https://github.com/shashmiprem35-dev" target="_blank" rel="noopener">View more on GitHub</a></p></section>
+
+<section id="education" class="reveal"><h2>Education</h2><p class="sub">Academic background</p><div class="grid">
+<div class="card"><div class="meta">June 2023 - May 2027</div><h3>Bachelor of Information Technology</h3><p>RVS College of Engineering and Technology<br><b>CGPA: 8.0</b></p></div>
+<div class="card"><div class="meta">June 2022 - March 2023</div><h3>Higher Secondary Certificate (HSC)</h3><p>St. Mary's Higher Secondary School<br><b>72%</b></p></div>
+<div class="card"><div class="meta">June 2020 - March 2021</div><h3>Secondary School Leaving Certificate (SSLC)</h3><p>St. Mary's Higher Secondary School<br><b>85%</b></p></div></div></section>
+
+<section id="certs" class="reveal"><h2>Certifications &amp; Workshops</h2><p class="sub">Continuous learning</p><div class="grid">
+<div class="card">Data Analytics; Retail Sales &amp; Growth Dashboard Using Power BI<br><span class="meta">NoviTech R&amp;D</span></div>
+<div class="card">Basics of Microsoft Power BI<br><span class="meta">UniAthena</span></div>
+<div class="card">Artificial Intelligence and Machine Learning<br><span class="meta">National Level Workshop</span></div>
+<div class="card">Flutter: From UI Design to App Development<br><span class="meta">New Technology Career Solution</span></div>
+<div class="card">Troubleshooting Network Problems<br><span class="meta">New Technology Institution</span></div></div>
+<h3 style="margin-top:30px">Soft Skills</h3><span class="tag">Communication</span><span class="tag">Problem Solving</span><span class="tag">Time Management</span><span class="tag">Teamwork</span></section>
+
+<section id="contact" class="reveal"><h2>Contact</h2><p class="sub">Open to entry-level opportunities</p><div class="grid">
+<div class="card"><h3>Get in touch</h3><p>Email: <a style="color:var(--accent)" href="mailto:shashmiprem35@gmail.com">shashmiprem35@gmail.com</a></p><p>Location: Ramanathapuram, Tamil Nadu / Coimbatore, India</p>
+<p><a style="color:var(--accent)" href="https://www.linkedin.com/in/shashmi-prem-2594582a3" target="_blank" rel="noopener">LinkedIn</a> | <a style="color:var(--accent)" href="https://github.com/shashmiprem35-dev" target="_blank" rel="noopener">GitHub</a></p></div>
+<div class="card"><form id="contact-form" action="https://formsubmit.co/shashmiprem35@gmail.com" method="POST"><input type="hidden" name="_subject" value="New message from your portfolio"><input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off"><input name="name" placeholder="Your name" required><input name="email" type="email" placeholder="Your email" required><textarea name="message" rows="4" placeholder="Message" required></textarea><button class="btn primary" style="border:0;cursor:pointer">Send Message</button><p id="form-status" role="status" style="margin:0;font-size:14px;color:var(--muted)"></p></form></div></div></section>
+
+<footer>&copy; 2026 Shashmitha Premananthan. All rights reserved.</footer>
+<script>
+const roles=["Full Stack Developer","Data Analyst"];let r=0,c=0,d=false;const el=document.getElementById('role');
+(function type(){const w=roles[r];el.textContent=w.slice(0,c)+'|';if(!d&&c++==w.length){d=true;return setTimeout(type,1400)}if(d&&c--==0){d=false;r=(r+1)%roles.length}setTimeout(type,d?40:80)})();
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('show');e.target.querySelectorAll('.bar i').forEach(b=>b.style.width=b.dataset.w+'%')}}),{threshold:.15});
+document.querySelectorAll('.reveal').forEach(s=>io.observe(s));
+document.getElementById('theme').onclick=()=>document.body.classList.toggle('light');
+const form=document.getElementById('contact-form'),note=document.getElementById('form-status');
+form.onsubmit=async e=>{e.preventDefault();const btn=form.querySelector('button');btn.disabled=true;note.textContent='Sending...';
+try{const res=await fetch('https://formsubmit.co/ajax/shashmiprem35@gmail.com',{method:'POST',headers:{Accept:'application/json'},body:new FormData(form)});
+const data=await res.json();if(!res.ok||String(data.success)!=='true')throw new Error();
+form.reset();note.textContent='Thank you! Your message has been sent.'}
+catch(err){note.textContent='Message not sent. Please email shashmiprem35@gmail.com directly.'}
+btn.disabled=false};
+</script></body></html>
